@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Dwello",
+  "description": "Find your vibe, your tribe, and your new home. The smartest way to find flats and roommates in India.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
